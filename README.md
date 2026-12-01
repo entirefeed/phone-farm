@@ -229,6 +229,7 @@ The common failures and the command that finds each one are in [docs/troubleshoo
 - [UI Automator](https://developer.android.com/training/testing/other-components/ui-automator) (Android developers). The framework under uiautomator2 and Appium's Android driver.
 - [PhoneLab retrospective](https://arxiv.org/abs/1902.01929) (Shi, Santos and Challen, 2019). What a research team learned from running a testbed of real phones.
 - [Pixel phone temperature guidance](https://support.google.com/pixelphone/answer/3333708?hl=en) (Google). What a phone does when it gets too hot: slower CPU, slower charging, radios off, then shutdown.
+- [awesome-agent-phone-use](https://github.com/pichnett/awesome-agent-phone-use) (Pichnett team). The different ways an AI agent gets onto a real phone: app APIs, agent frameworks, USB device control, device clouds, emulators, and hardware where a robot taps the screen and a camera reads it. It's a map of routes, not a setup guide.
 
 ## Contributing
 
